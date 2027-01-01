@@ -18,7 +18,7 @@
 - Building **AI + Backend systems** with real-world use cases  
 - Focused on **Flask, APIs, NLP, and scalable architecture**  
 - Learning through execution, not passive tutorials  
-- Actively contributing to **open source (GSoC-focused)**  
+- Actively contributing to **open source
 - Interested in solving **real problems, not toy projects**  
 
 ---
@@ -59,20 +59,7 @@
 
 ---
 
-## Open Source & GSoC Focus
 
-- Made first successful pull request (documentation + improvements)  
-- Exploring beginner-friendly issues in active organizations  
-- Focus areas:
-  - Backend development  
-  - API integrations  
-  - AI/NLP systems  
-
-Goal: Contribute consistently and get selected for **GSoC**
-
----
-
-## Current Focus
 
 - Writing cleaner, scalable backend code  
 - Strengthening DSA problem-solving  
